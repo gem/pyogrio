@@ -70,4 +70,4 @@ This project is made possible by the tremendous efforts of the GDAL, Fiona, and
 Geopandas communities.
 
 -   Core I/O methods and supporting functions adapted from [Fiona](https://github.com/Toblerity/Fiona)
--   Inspired by [Fiona PR](https://github.com/Toblerity/Fiona/pull/540/files)
+-   Inspired by [Fiona PR](https://github.com/Toblerity/Fiona/pull/540/files) 
