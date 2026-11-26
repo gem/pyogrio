@@ -64,7 +64,7 @@ for more information and examples to get started using Pyogrio.
 You can also check out the [API documentation](https://pyogrio.readthedocs.io/en/latest/api.html)
 for full details on using the API.
 
-## Credits
+## Credits 
 
 This project is made possible by the tremendous efforts of the GDAL, Fiona, and
 Geopandas communities.
